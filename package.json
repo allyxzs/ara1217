@@ -1,0 +1,15 @@
+{
+  "name": "ara1217-logistics-panel",
+  "version": "1.0.0",
+  "description": "Logistics Panel (Painel de Logística): local fleet panel — delivery rate, OTIF and cost per km per route and in total, progress vs targets and on-track/at-risk/off-track status. Trilingual EN/PT/ES, zero dependencies.",
+  "type": "module",
+  "private": true,
+  "license": "MIT",
+  "engines": { "node": ">=22.18" },
+  "scripts": {
+    "demo": "node src/main.ts demo",
+    "grafico": "node src/main.ts grafico",
+    "serve": "node src/main.ts serve",
+    "test": "node --test tests/*.test.ts"
+  }
+}
