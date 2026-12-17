@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="460" viewBox="0 0 880 460" role="img" aria-label="OTIF per route against target">
+<rect width="880" height="460" fill="#04141b"/>
+<text x="70" y="34" fill="#ecfeff" font-family="system-ui,sans-serif" font-size="21" font-weight="bold">ARA 1217 · Logistics Panel — OTIF per route</text>
+<text x="70" y="54" fill="#7fb3c2" font-family="system-ui,sans-serif" font-size="13">Fictional demo routes · 2026-12-17 · bar = OTIF % · dashed line = target 95%</text>
+<g font-family="system-ui,sans-serif">
+<line x1="70" y1="382.0" x2="850" y2="382.0" stroke="#12303a" stroke-width="1"/><text x="60" y="386.0" fill="#7fb3c2" font-size="12" text-anchor="end">0</text>
+<line x1="70" y1="302.5" x2="850" y2="302.5" stroke="#12303a" stroke-width="1"/><text x="60" y="306.5" fill="#7fb3c2" font-size="12" text-anchor="end">25</text>
+<line x1="70" y1="223.0" x2="850" y2="223.0" stroke="#12303a" stroke-width="1"/><text x="60" y="227.0" fill="#7fb3c2" font-size="12" text-anchor="end">50</text>
+<line x1="70" y1="143.5" x2="850" y2="143.5" stroke="#12303a" stroke-width="1"/><text x="60" y="147.5" fill="#7fb3c2" font-size="12" text-anchor="end">75</text>
+<line x1="70" y1="64.0" x2="850" y2="64.0" stroke="#12303a" stroke-width="1"/><text x="60" y="68.0" fill="#7fb3c2" font-size="12" text-anchor="end">100</text>
+<rect x="103.0" y="74.6" width="64.0" height="307.4" rx="8" fill="#67e8f9"/>
+<text x="135.0" y="64.6" fill="#ecfeff" font-size="13" font-weight="bold" text-anchor="middle">96.67%</text>
+<text x="135.0" y="406" fill="#cffafe" font-size="12" text-anchor="middle">North Loop</text>
+<text x="135.0" y="426" fill="#7fb3c2" font-size="11" text-anchor="middle">cost/km 4</text>
+<text x="135.0" y="444" fill="#67e8f9" font-size="11" text-anchor="middle">on-track</text>
+<rect x="233.0" y="74.6" width="64.0" height="307.4" rx="8" fill="#67e8f9"/>
+<text x="265.0" y="64.6" fill="#ecfeff" font-size="13" font-weight="bold" text-anchor="middle">96.67%</text>
+<text x="265.0" y="406" fill="#cffafe" font-size="12" text-anchor="middle">Harbor Run</text>
+<text x="265.0" y="426" fill="#7fb3c2" font-size="11" text-anchor="middle">cost/km 4.5</text>
+<text x="265.0" y="444" fill="#67e8f9" font-size="11" text-anchor="middle">on-track</text>
+<rect x="363.0" y="90.5" width="64.0" height="291.5" rx="8" fill="#facc15"/>
+<text x="395.0" y="80.5" fill="#ecfeff" font-size="13" font-weight="bold" text-anchor="middle">91.67%</text>
+<text x="395.0" y="406" fill="#cffafe" font-size="12" text-anchor="middle">Airport Shuttle</text>
+<text x="395.0" y="426" fill="#7fb3c2" font-size="11" text-anchor="middle">cost/km 4.95</text>
+<text x="395.0" y="444" fill="#facc15" font-size="11" text-anchor="middle">at-risk</text>
+<rect x="493.0" y="114.0" width="64.0" height="268.0" rx="8" fill="#fb7185"/>
+<text x="525.0" y="104.0" fill="#ecfeff" font-size="13" font-weight="bold" text-anchor="middle">84.29%</text>
+<text x="525.0" y="406" fill="#cffafe" font-size="12" text-anchor="middle">Old Town Drops</text>
+<text x="525.0" y="426" fill="#7fb3c2" font-size="11" text-anchor="middle">cost/km 5.5</text>
+<text x="525.0" y="444" fill="#fb7185" font-size="11" text-anchor="middle">off-track</text>
+<rect x="623.0" y="148.8" width="64.0" height="233.2" rx="8" fill="#fb7185"/>
+<text x="655.0" y="138.8" fill="#ecfeff" font-size="13" font-weight="bold" text-anchor="middle">73.33%</text>
+<text x="655.0" y="406" fill="#cffafe" font-size="12" text-anchor="middle">Mountain Pass</text>
+<text x="655.0" y="426" fill="#7fb3c2" font-size="11" text-anchor="middle">cost/km 5.5</text>
+<text x="655.0" y="444" fill="#fb7185" font-size="11" text-anchor="middle">off-track</text>
+<rect x="753.0" y="76.7" width="64.0" height="305.3" rx="8" fill="#67e8f9"/>
+<text x="785.0" y="66.7" fill="#ecfeff" font-size="13" font-weight="bold" text-anchor="middle">96%</text>
+<text x="785.0" y="406" fill="#cffafe" font-size="12" text-anchor="middle">South Depot Link</text>
+<text x="785.0" y="426" fill="#7fb3c2" font-size="11" text-anchor="middle">cost/km 4.5</text>
+<text x="785.0" y="444" fill="#67e8f9" font-size="11" text-anchor="middle">on-track</text>
+<line x1="70" y1="79.9" x2="850" y2="79.9" stroke="#22d3ee" stroke-width="2" stroke-dasharray="7 5"/>
+<text x="850" y="71.9" fill="#67e8f9" font-size="12" text-anchor="end">target 95%</text>
+</g>
+</svg>

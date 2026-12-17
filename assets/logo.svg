@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="192" height="192" viewBox="0 0 192 192" role="img" aria-label="ARA 1217 Logistics Panel logo">
+<rect width="192" height="192" rx="36" fill="#04141b"/>
+<path d="M22 150 H170" stroke="#22d3ee" stroke-width="5" stroke-dasharray="16 12" stroke-linecap="round"/>
+<rect x="30" y="58" width="78" height="56" rx="10" fill="rgba(103,232,249,0.16)" stroke="#67e8f9" stroke-width="5"/>
+<path d="M108 80 h26 l20 20 v14 h-46 z" fill="rgba(103,232,249,0.28)" stroke="#67e8f9" stroke-width="5" stroke-linejoin="round"/>
+<path d="M44 76 h50 M44 92 h34" stroke="#67e8f9" stroke-width="6" stroke-linecap="round"/>
+<circle cx="58" cy="126" r="13" fill="#06222b" stroke="#22d3ee" stroke-width="5"/>
+<circle cx="132" cy="126" r="13" fill="#06222b" stroke="#22d3ee" stroke-width="5"/>
+<circle cx="160" cy="42" r="10" fill="none" stroke="#67e8f9" stroke-width="5"/>
+<circle cx="160" cy="42" r="3.5" fill="#67e8f9"/>
+</svg>
